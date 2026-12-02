@@ -1,7 +1,7 @@
 {
   "name": "@flegartech/pulse-fitness-tracker",
   "version": "1.0.0",
-  "description": "Biometric strength & endurance analytics platform, progressive overload volume load engine, and 1RM estimator.",
+  "description": "TypeScript workout analytics and reusable React components for one-rep-max estimates, heart-rate zones, and session summaries.",
   "type": "module",
   "scripts": {
     "dev": "vite",
