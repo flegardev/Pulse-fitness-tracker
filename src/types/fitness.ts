@@ -30,7 +30,7 @@ export const ExerciseSessionSchema = z.object({
 export type ExerciseSession = z.infer<typeof ExerciseSessionSchema>;
 
 export const WorkoutSessionSchema = z.object({
-  id: z.string().uuid(),
+  id: z.guid(),
   userId: z.string(),
   title: z.string().min(1),
   startTime: z.number().int().positive(),
